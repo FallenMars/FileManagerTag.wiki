@@ -1,15 +1,20 @@
-# 文件管理与标签 · 使用教程
+# File Manager & Tags — Guide
 
-> 一个基于 WPF (.NET 8) 的 Windows 本地文件分类与预览工具。
-> 支持导入分类、星标/访问排序、多级标签、动图文件夹图标、批量重命名、类资源管理器交互。
+> A WPF (.NET 8) Windows tool for local file classification, tags, sorting and batch ops.
 
-## 目录
+## Contents
 
-- [快速开始](快速开始) —— 下载运行、导入分类、界面与多选
-- [标签与排序](标签与排序) —— 多级标签、筛选、排序与星标
-- [批量操作](批量操作) —— 批量重命名、复制移动、自定义图标、拖拽
-- [常见问题](常见问题) —— 下载卡顿、动图、右键卡顿等
+**English**
+
+- [Quick Start](Quick-Start) — download, import & classify, UI & multi-select
+- [Tags & Sorting](Tags-and-Sorting) — tag hierarchy, filter, sorting & stars
+- [Batch Operations](Batch-Operations) — batch rename, copy/move, folder icons, drag
+- [FAQ](FAQ) — common issues
+
+**中文**
+
+- [快速开始](快速开始) · [标签与排序](标签与排序) · [批量操作](批量操作) · [常见问题](常见问题)
 
 ---
 
-完整文档也备份在仓库 `docs/使用教程.md`。
+The complete guide is also kept in the repo at `docs/使用教程.md` and `docs/wiki/`.
